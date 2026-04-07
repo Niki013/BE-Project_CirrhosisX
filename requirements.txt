@@ -1,0 +1,9 @@
+numpy
+opencv-python
+nibabel
+xgboost
+scikit-learn
+tensorflow
+gradio
+matplotlib
+seaborn
